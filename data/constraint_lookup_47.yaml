@@ -1,0 +1,382 @@
+version: "1.0"
+entries:
+  - id: 1
+    modality: t2w
+    tissue_a: CSF
+    tissue_b: WM
+    phrase: "markedly hyperintense"
+    tau_lo: 3.50
+    tau_hi: 4.20
+    edge_case: false
+  - id: 2
+    modality: t2w
+    tissue_a: CSF
+    tissue_b: WM
+    phrase: "strongly hyperintense"
+    tau_lo: 3.40
+    tau_hi: 4.25
+    edge_case: false
+  - id: 3
+    modality: t2w
+    tissue_a: CSF
+    tissue_b: WM
+    phrase: "bright"
+    tau_lo: 3.20
+    tau_hi: 4.30
+    edge_case: false
+  - id: 4
+    modality: t2w
+    tissue_a: CSF
+    tissue_b: WM
+    phrase: "hyperintense"
+    tau_lo: 3.00
+    tau_hi: 4.40
+    edge_case: false
+  - id: 5
+    modality: t2w
+    tissue_a: CSF
+    tissue_b: WM
+    phrase: "very bright"
+    tau_lo: 3.50
+    tau_hi: 4.30
+    edge_case: false
+  - id: 6
+    modality: t2w
+    tissue_a: GM
+    tissue_b: WM
+    phrase: "mildly hyperintense"
+    tau_lo: 1.25
+    tau_hi: 1.65
+    edge_case: false
+  - id: 7
+    modality: t2w
+    tissue_a: GM
+    tissue_b: WM
+    phrase: "moderately hyperintense"
+    tau_lo: 1.30
+    tau_hi: 1.75
+    edge_case: false
+  - id: 8
+    modality: t2w
+    tissue_a: GM
+    tissue_b: WM
+    phrase: "slightly hyperintense"
+    tau_lo: 1.15
+    tau_hi: 1.55
+    edge_case: false
+  - id: 9
+    modality: t2w
+    tissue_a: GM
+    tissue_b: WM
+    phrase: "hyperintense"
+    tau_lo: 1.20
+    tau_hi: 1.70
+    edge_case: false
+  - id: 10
+    modality: t2w
+    tissue_a: CSF
+    tissue_b: GM
+    phrase: "markedly hyperintense"
+    tau_lo: 2.30
+    tau_hi: 3.10
+    edge_case: false
+  - id: 11
+    modality: t2w
+    tissue_a: CSF
+    tissue_b: GM
+    phrase: "hyperintense"
+    tau_lo: 2.10
+    tau_hi: 3.20
+    edge_case: false
+  - id: 12
+    modality: t2w
+    tissue_a: CSF
+    tissue_b: GM
+    phrase: "bright"
+    tau_lo: 2.20
+    tau_hi: 3.15
+    edge_case: false
+
+  - id: 13
+    modality: t2f
+    tissue_a: CSF
+    tissue_b: WM
+    phrase: "suppressed"
+    tau_lo: 0.10
+    tau_hi: 0.45
+    edge_case: false
+  - id: 14
+    modality: t2f
+    tissue_a: CSF
+    tissue_b: WM
+    phrase: "fluid-suppressed"
+    tau_lo: 0.10
+    tau_hi: 0.42
+    edge_case: false
+  - id: 15
+    modality: t2f
+    tissue_a: CSF
+    tissue_b: WM
+    phrase: "markedly hypointense"
+    tau_lo: 0.08
+    tau_hi: 0.40
+    edge_case: false
+  - id: 16
+    modality: t2f
+    tissue_a: CSF
+    tissue_b: WM
+    phrase: "dark"
+    tau_lo: 0.10
+    tau_hi: 0.48
+    edge_case: false
+  - id: 17
+    modality: t2f
+    tissue_a: CSF
+    tissue_b: WM
+    phrase: "nulled"
+    tau_lo: 0.05
+    tau_hi: 0.38
+    edge_case: false
+  - id: 18
+    modality: t2f
+    tissue_a: CSF
+    tissue_b: WM
+    phrase: "hypointense"
+    tau_lo: 0.12
+    tau_hi: 0.50
+    edge_case: false
+  - id: 19
+    modality: t2f
+    tissue_a: GM
+    tissue_b: WM
+    phrase: "slightly hyperintense"
+    tau_lo: 1.10
+    tau_hi: 1.45
+    edge_case: false
+  - id: 20
+    modality: t2f
+    tissue_a: GM
+    tissue_b: WM
+    phrase: "mildly hyperintense"
+    tau_lo: 1.12
+    tau_hi: 1.48
+    edge_case: false
+  - id: 21
+    modality: t2f
+    tissue_a: GM
+    tissue_b: WM
+    phrase: "isointense to mildly hyperintense"
+    tau_lo: 1.02
+    tau_hi: 1.40
+    edge_case: false
+  - id: 22
+    modality: t2f
+    tissue_a: CSF
+    tissue_b: GM
+    phrase: "suppressed"
+    tau_lo: 0.08
+    tau_hi: 0.38
+    edge_case: false
+  - id: 23
+    modality: t2f
+    tissue_a: CSF
+    tissue_b: GM
+    phrase: "markedly hypointense"
+    tau_lo: 0.06
+    tau_hi: 0.35
+    edge_case: false
+  - id: 24
+    modality: t2f
+    tissue_a: CSF
+    tissue_b: GM
+    phrase: "dark"
+    tau_lo: 0.08
+    tau_hi: 0.42
+    edge_case: false
+
+  - id: 25
+    modality: t1n
+    tissue_a: CSF
+    tissue_b: WM
+    phrase: "markedly hypointense"
+    tau_lo: 0.22
+    tau_hi: 0.48
+    edge_case: false
+  - id: 26
+    modality: t1n
+    tissue_a: CSF
+    tissue_b: WM
+    phrase: "hypointense"
+    tau_lo: 0.25
+    tau_hi: 0.55
+    edge_case: false
+  - id: 27
+    modality: t1n
+    tissue_a: CSF
+    tissue_b: WM
+    phrase: "dark"
+    tau_lo: 0.20
+    tau_hi: 0.52
+    edge_case: false
+  - id: 28
+    modality: t1n
+    tissue_a: CSF
+    tissue_b: WM
+    phrase: "low signal"
+    tau_lo: 0.24
+    tau_hi: 0.54
+    edge_case: false
+  - id: 29
+    modality: t1n
+    tissue_a: GM
+    tissue_b: WM
+    phrase: "mildly hypointense"
+    tau_lo: 0.68
+    tau_hi: 0.88
+    edge_case: false
+  - id: 30
+    modality: t1n
+    tissue_a: GM
+    tissue_b: WM
+    phrase: "slightly hypointense"
+    tau_lo: 0.72
+    tau_hi: 0.90
+    edge_case: false
+  - id: 31
+    modality: t1n
+    tissue_a: GM
+    tissue_b: WM
+    phrase: "hypointense"
+    tau_lo: 0.65
+    tau_hi: 0.88
+    edge_case: false
+  - id: 32
+    modality: t1n
+    tissue_a: GM
+    tissue_b: WM
+    phrase: "darker"
+    tau_lo: 0.66
+    tau_hi: 0.89
+    edge_case: false
+  - id: 33
+    modality: t1n
+    tissue_a: CSF
+    tissue_b: GM
+    phrase: "hypointense"
+    tau_lo: 0.30
+    tau_hi: 0.65
+    edge_case: false
+  - id: 34
+    modality: t1n
+    tissue_a: CSF
+    tissue_b: GM
+    phrase: "dark"
+    tau_lo: 0.28
+    tau_hi: 0.62
+    edge_case: false
+
+  - id: 35
+    modality: t1c
+    tissue_a: CSF
+    tissue_b: WM
+    phrase: "markedly hypointense"
+    tau_lo: 0.20
+    tau_hi: 0.46
+    edge_case: false
+  - id: 36
+    modality: t1c
+    tissue_a: CSF
+    tissue_b: WM
+    phrase: "hypointense"
+    tau_lo: 0.22
+    tau_hi: 0.52
+    edge_case: false
+  - id: 37
+    modality: t1c
+    tissue_a: CSF
+    tissue_b: WM
+    phrase: "dark"
+    tau_lo: 0.20
+    tau_hi: 0.50
+    edge_case: false
+  - id: 38
+    modality: t1c
+    tissue_a: GM
+    tissue_b: WM
+    phrase: "mildly hypointense"
+    tau_lo: 0.70
+    tau_hi: 0.90
+    edge_case: false
+  - id: 39
+    modality: t1c
+    tissue_a: GM
+    tissue_b: WM
+    phrase: "slightly hypointense"
+    tau_lo: 0.72
+    tau_hi: 0.92
+    edge_case: false
+  - id: 40
+    modality: t1c
+    tissue_a: GM
+    tissue_b: WM
+    phrase: "isointense"
+    tau_lo: 0.85
+    tau_hi: 1.15
+    edge_case: false
+  - id: 41
+    modality: t1c
+    tissue_a: CSF
+    tissue_b: GM
+    phrase: "hypointense"
+    tau_lo: 0.28
+    tau_hi: 0.62
+    edge_case: false
+  - id: 42
+    modality: t1c
+    tissue_a: CSF
+    tissue_b: GM
+    phrase: "dark"
+    tau_lo: 0.25
+    tau_hi: 0.60
+    edge_case: false
+  - id: 43
+    modality: t2w
+    tissue_a: GM
+    tissue_b: WM
+    phrase: "isointense"
+    tau_lo: 0.90
+    tau_hi: 1.15
+    edge_case: false
+
+  - id: 44
+    modality: t2w
+    tissue_a: CSF
+    tissue_b: WM
+    phrase: "variable hyperintense"
+    tau_lo: 2.40
+    tau_hi: 5.00
+    edge_case: true
+  - id: 45
+    modality: t2f
+    tissue_a: CSF
+    tissue_b: WM
+    phrase: "incompletely suppressed"
+    tau_lo: 0.05
+    tau_hi: 0.65
+    edge_case: true
+  - id: 46
+    modality: t1n
+    tissue_a: GM
+    tissue_b: WM
+    phrase: "variable contrast"
+    tau_lo: 0.55
+    tau_hi: 1.00
+    edge_case: true
+  - id: 47
+    modality: t1c
+    tissue_a: GM
+    tissue_b: WM
+    phrase: "variable contrast"
+    tau_lo: 0.55
+    tau_hi: 1.05
+    edge_case: true
